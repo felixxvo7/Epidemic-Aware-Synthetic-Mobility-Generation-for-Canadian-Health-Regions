@@ -1,0 +1,46 @@
+# ============================================================================
+# Project Configuration
+# Epidemic-Aware Synthetic Mobility Generation for Canadian Health Regions
+# ============================================================================
+
+# ── Data Sources ──
+[data_sources]
+health_region_boundary_url = "https://www150.statcan.gc.ca/pub/82-402-x/2018001/data-donnees/boundary-limites/arcinfo/HR_000b18a-eng.zip"
+health_region_catalogue = "82-402-X (2018)"
+openflights_routes_url = "https://raw.githubusercontent.com/jpatokal/openflights/master/data/routes.dat"
+openflights_airports_url = "https://raw.githubusercontent.com/jpatokal/openflights/master/data/airports.dat"
+covid19_cases_url = "https://raw.githubusercontent.com/ccodwg/Covid19Canada/master/timeseries_hr/cases_timeseries_hr.csv"
+osm_canada_url = "https://download.geofabrik.de/north-america/canada-latest.osm.pbf"
+
+# ── Study Period ──
+[study_period]
+wave1_start = "2020-03-01"
+wave1_end = "2020-09-30"
+wave1_epi_week_start = 10  # Epidemiological week of 2020
+wave1_epi_week_end = 36
+
+# ── Spatial Parameters ──
+[spatial]
+target_crs = "EPSG:4326"  # WGS84 for centroids and distances
+boundary_crs = "EPSG:3347"  # Lambert Conformal Conic (original StatsCan projection)
+expected_node_count_min = 85
+expected_node_count_max = 120
+
+# ── Road Routing ──
+[routing]
+max_road_time_hours = 48.0  # Beyond this, mark pair as disconnected
+osrm_url = "http://localhost:5000"
+osrm_chunk_size = 80  # Max coordinates per OSRM table query
+
+# ── Flight Parameters ──
+[flight]
+flight_share_target_min = 0.15  # Expected 15-30% for long-distance pairs
+flight_share_target_max = 0.30
+
+# ── Gravity Model (Stage 1, Month 2) ──
+[gravity]
+# These will be calibrated in Month 2
+
+# ── Random Seed ──
+[reproducibility]
+random_seed = 42

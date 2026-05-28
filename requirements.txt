@@ -1,0 +1,32 @@
+# Core geospatial
+geopandas>=0.14.0
+shapely>=2.0
+pyproj>=3.6
+
+# Data processing
+pandas>=2.1
+numpy>=1.25
+pyarrow>=14.0
+
+# Graph and network
+networkx>=3.2
+
+# Routing
+openrouteservice>=2.3
+
+# HTTP requests
+requests>=2.31
+
+# Visualization
+matplotlib>=3.8
+seaborn>=0.13
+
+# Scientific computing
+scipy>=1.11
+
+# Jupyter
+jupyter>=1.0
+ipykernel>=6.25
+
+# Utilities
+tqdm>=4.66

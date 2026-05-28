@@ -1,0 +1,112 @@
+node_id,hr_uid,region_name,province,centroid_lat,centroid_lon
+0,1011,Eastern Regional Health Authority,Newfoundland and Labrador,47.657170911640705,-54.530570704422686
+1,1012,Central Regional Health Authority,Newfoundland and Labrador,48.778669574382214,-55.8078593564647
+2,1013,Western Regional Health Authority,Newfoundland and Labrador,49.18092322305337,-57.31577589274383
+3,1014,Labrador-Grenfell Regional Health Authority,Newfoundland and Labrador,55.859541378782666,-62.46843341551924
+4,1100,Prince Edward Island,Prince Edward Island,46.50354534881319,-63.61605526969912
+5,1201,Zone 1 - Western,Nova Scotia,44.391906721790775,-65.17934933946894
+6,1202,Zone 2 - Northern,Nova Scotia,45.43389982393601,-63.5023092379554
+7,1203,Zone 3 - Eastern,Nova Scotia,46.29540690184122,-60.905897574429694
+8,1204,Zone 4 - Central,Nova Scotia,44.854224201123,-63.46564771929967
+9,1301,Zone 1 (Moncton area),New Brunswick,46.29247326170427,-65.08433885115763
+10,1302,Zone 2 (Saint John area),New Brunswick,45.65399909162424,-65.68608324353087
+11,1303,Zone 3 (Fredericton area),New Brunswick,46.46134515266873,-66.80542064762719
+12,1304,Zone 4 (Edmundston area),New Brunswick,47.39933115414455,-67.99365788170547
+13,1305,Zone 5 (Campbellton area),New Brunswick,47.72581052094719,-66.64024868587904
+14,1306,Zone 6 (Bathurst area),New Brunswick,47.556445198517935,-65.54873871686813
+15,1307,Zone 7 (Miramichi area),New Brunswick,46.97152544588823,-65.87686683856599
+16,2401,Région du Bas-Saint-Laurent,Quebec,48.050263978575416,-68.44619141710356
+17,2402,Région du Saguenay—Lac-Saint-Jean,Quebec,50.32377070693197,-71.82219774041758
+18,2403,Région de la Capitale-Nationale,Quebec,47.378913744612674,-71.3376504265118
+19,2404,Région de la Mauricie et du Centre-du-Québec,Quebec,47.57853009910154,-73.20948862173883
+20,2405,Région de l'Estrie,Quebec,45.48029592891446,-71.55607166737403
+21,2406,Région de Montréal,Quebec,45.55242190487475,-73.60054651913285
+22,2407,Région de l'Outaouais,Quebec,46.610512192213854,-76.77311816048835
+23,2408,Région de l'Abitibi-Témiscamingue,Quebec,47.60935595226223,-77.99896156879734
+24,2409,Région de la Côte-Nord,Quebec,51.5664499678585,-63.56631243032777
+25,2410,Région du Nord-du-Québec,Quebec,51.96406155428993,-75.03578075188199
+26,2411,Région de la Gaspésie—Îles-de-la-Madeleine,Quebec,48.55080812178325,-65.15057182883464
+27,2412,Région de la Chaudière-Appalaches,Quebec,46.5550907076433,-71.03010561632956
+28,2413,Région de Laval,Quebec,45.606155834153256,-73.7252775488072
+29,2414,Région de Lanaudière,Quebec,46.71210715498501,-73.97326404965149
+30,2415,Région des Laurentides,Quebec,46.61127086197335,-75.12114815269038
+31,2416,Région de la Montérégie,Quebec,45.54441700045899,-72.94504773280534
+32,2417,Région du Nunavik,Quebec,58.77871791084455,-74.29119309668192
+33,2418,Région des Terres-Cries-de-la-Baie-James,Quebec,53.67975757209888,-78.57670512164573
+34,3526,The District of Algoma Health Unit,Ontario,47.61492028223684,-84.49286390663515
+35,3527,Brant County Health Unit,Ontario,43.134987494307346,-80.29762789193629
+36,3530,Durham Regional Health Unit,Ontario,44.15530439211239,-79.11092737873949
+37,3533,Grey Bruce Health Unit,Ontario,44.58718590356388,-80.71131428457676
+38,3534,Haldimand-Norfolk Health Unit,Ontario,42.83520910336023,-80.26608758700732
+39,3535,"Haliburton, Kawartha, Pine Ridge District Health Unit",Ontario,44.81022395454234,-78.8799076931267
+40,3536,Halton Regional Health Unit,Ontario,43.51034970875309,-79.89471946337002
+41,3537,City of Hamilton Health Unit,Ontario,43.26075544317604,-79.99351866820086
+42,3538,Hastings and Prince Edward Counties Health Unit,Ontario,44.735046807878504,-77.59554469457197
+43,3539,Huron County Health Unit,Ontario,43.64551937725726,-81.42119804763644
+44,3540,Chatham-Kent Health Unit,Ontario,42.35629754224965,-82.12675166563437
+45,3541,"Kingston, Frontenac and Lennox and Addington Health Unit",Ontario,44.64248221134448,-76.84254025331359
+46,3542,Lambton Health Unit,Ontario,42.895652781009545,-82.1227831210628
+47,3543,"Leeds, Grenville and Lanark District Health Unit",Ontario,44.8573900062151,-76.0088856102585
+48,3544,Middlesex-London Health Unit,Ontario,42.95036095192851,-81.34895302431168
+49,3546,Niagara Regional Area Health Unit,Ontario,43.049600656718994,-79.38589931617423
+50,3547,North Bay Parry Sound District Health Unit,Ontario,46.07656399731536,-79.62954271942331
+51,3549,Northwestern Health Unit,Ontario,51.8316618071756,-92.33127408267592
+52,3551,City of Ottawa Health Unit,Ontario,45.24967030090363,-75.77027048173129
+53,3553,Peel Regional Health Unit,Ontario,43.7646839347662,-79.78498810350537
+54,3554,Perth District Health Unit,Ontario,43.52448910265568,-81.05984865270918
+55,3555,Peterborough County–City Health Unit,Ontario,44.49872249141716,-78.13573272885958
+56,3556,Porcupine Health Unit,Ontario,52.010543885993414,-83.77099956146294
+57,3557,Renfrew County and District Health Unit,Ontario,45.69557365463305,-77.8553399540856
+58,3558,The Eastern Ontario Health Unit,Ontario,45.22171004608221,-74.87142840992936
+59,3560,Simcoe Muskoka District Health Unit,Ontario,44.742576598076255,-79.45681301068609
+60,3561,Sudbury and District Health Unit,Ontario,47.16065263483821,-81.42510466430048
+61,3562,Thunder Bay District Health Unit,Ontario,52.40780517786612,-88.03266093000755
+62,3563,Timiskaming Health Unit,Ontario,47.49427309445184,-80.31522635044537
+63,3565,Waterloo Health Unit,Ontario,43.47716989382498,-80.56478069294073
+64,3566,Wellington-Dufferin-Guelph Health Unit,Ontario,43.840958105817556,-80.43757477045263
+65,3568,Windsor-Essex County Health Unit,Ontario,42.123100661291375,-82.78756741512524
+66,3570,York Regional Health Unit,Ontario,44.10491681205811,-79.41231939057747
+67,3575,Oxford Elgin St. Thomas Health Unit,Ontario,42.91285370515547,-80.70746023443905
+68,3595,City of Toronto Health Unit,Ontario,43.718304403532514,-79.4220175788962
+69,4601,Winnipeg Regional Health Authority,Manitoba,49.88891816202725,-97.15104407594762
+70,4602,Prairie Mountain Health,Manitoba,51.00054718183669,-100.14803506784018
+71,4603,Interlake-Eastern Regional Health Authority,Manitoba,51.62886310859698,-96.97275181015799
+72,4604,Northern Regional Health Authority,Manitoba,56.474950100069634,-95.80530653666364
+73,4605,Southern Health—Santé Sud,Manitoba,49.88901648066107,-98.22743504125066
+74,4701,Sun Country Regional Health Authority,Saskatchewan,49.653716001244504,-103.33805347518287
+75,4702,Five Hills Regional Health Authority,Saskatchewan,50.09149219799608,-105.84840360244701
+76,4703,Cypress Regional Health Authority,Saskatchewan,50.010000456576016,-108.48258641519995
+77,4704,Regina Qu'Appelle Regional Health Authority,Saskatchewan,50.68416135294548,-104.30789901458222
+78,4705,Sunrise Regional Health Authority,Saskatchewan,51.39561807060222,-102.63746874104746
+79,4706,Saskatoon Regional Health Authority,Saskatchewan,51.954056379823584,-105.36371421681028
+80,4707,Heartland Regional Health Authority,Saskatchewan,51.65214576102993,-108.64222802543875
+81,4708,Kelsey Trail Regional Health Authority,Saskatchewan,53.1496643794396,-103.22333522010456
+82,4709,Prince Albert Parkland Regional Health Authority,Saskatchewan,53.50253057898381,-106.66203580083084
+83,4710,Prairie North Regional Health Authority,Saskatchewan,53.539865862373794,-109.11554034287221
+84,4711,Mamawetan Churchill River Regional Health Authority,Saskatchewan,56.40138895041636,-104.24466157416191
+85,4712,Keewatin Yatthé Regional Health Authority,Saskatchewan,56.48671320579824,-108.1792358942392
+86,4713,Athabasca Health Authority,Saskatchewan,59.43284311435771,-106.0035495080694
+87,4831,South Zone,Alberta,50.351641655882034,-111.09520059873651
+88,4832,Calgary Zone,Alberta,51.07026009947593,-114.06812195899889
+89,4833,Central Zone,Alberta,52.63913653724025,-113.41236877998192
+90,4834,Edmonton Zone,Alberta,53.53474270051153,-114.24428053335079
+91,4835,North Zone,Alberta,56.06773528008975,-115.00045223043648
+92,5911,East Kootenay Health Service Delivery Area,British Columbia,50.74977307695155,-116.130270878049
+93,5912,Kootenay-Boundary Health Service Delivery Area,British Columbia,50.0330014833286,-117.48299393498763
+94,5913,Okanagan Health Service Delivery Area,British Columbia,49.967199119051145,-119.14253602953708
+95,5914,Thompson/Cariboo Health Service Delivery Area,British Columbia,51.303982505453995,-121.27100681137254
+96,5921,Fraser East Health Service Delivery Area,British Columbia,49.57716732914876,-121.55679812666963
+97,5922,Fraser North Health Service Delivery Area,British Columbia,49.55168413608928,-122.49979655694236
+98,5923,Fraser South Health Service Delivery Area,British Columbia,49.11154893179598,-122.7736191336324
+99,5931,Richmond Health Service Delivery Area,British Columbia,49.17219099844347,-123.08081198292058
+100,5932,Vancouver Health Service Delivery Area,British Columbia,49.2562340513786,-123.13986514963867
+101,5933,North Shore/Coast Garibaldi Health Service Delivery Area,British Columbia,52.2338465892057,-125.95994857549098
+102,5941,South Vancouver Island Health Service Delivery Area,British Columbia,48.514990946687305,-123.96740414560412
+103,5942,Central Vancouver Island Health Service Delivery Area,British Columbia,49.08193170448486,-124.3063857862209
+104,5943,North Vancouver Island Health Service Delivery Area,British Columbia,51.15959668318696,-125.56199081648447
+105,5951,Northwest Health Service Delivery Area,British Columbia,56.24174275590049,-128.22769093865878
+106,5952,Northern Interior Health Service Delivery Area,British Columbia,55.088992013775226,-124.37852655724882
+107,5953,Northeast Health Service Delivery Area,British Columbia,56.89996778474683,-121.91696051879696
+108,6001,Yukon,Yukon,64.81945146094054,-136.8038577580798
+109,6101,Northwest Territories,Northwest Territories,65.299598511377,-121.37006272038727
+110,6201,Nunavut,Nunavut,66.00099130210941,-100.12187598670151
