@@ -1,0 +1,17 @@
+{
+  "population_norm": {
+    "min": 825.0,
+    "max": 4537245.0,
+    "method": "minmax"
+  },
+  "pop_density_per_km2_norm": {
+    "min": 0.020862774540794823,
+    "max": 30.34678142462005,
+    "method": "minmax"
+  },
+  "gdp_per_capita_norm": {
+    "min": 43000.0,
+    "max": 95000.0,
+    "method": "minmax"
+  }
+}

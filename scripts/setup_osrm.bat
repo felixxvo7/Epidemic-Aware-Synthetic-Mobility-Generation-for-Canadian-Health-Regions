@@ -83,7 +83,7 @@ echo Server running at: http://localhost:5000
 echo Test with: curl "http://localhost:5000/route/v1/driving/-75.6972,45.4215;-79.3832,43.6532?overview=false"
 echo.
 echo To compute travel times, run:
-echo   .venv\Scripts\python.exe scripts\03_road_travel_times.py --mode osrm
+echo   .venv\Scripts\python.exe scripts\07_road_travel_times.py --mode osrm
 echo.
 echo To stop the server later:
 echo   docker stop osrm-canada
