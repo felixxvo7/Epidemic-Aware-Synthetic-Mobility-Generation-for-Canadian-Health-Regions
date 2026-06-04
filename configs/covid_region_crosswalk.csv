@@ -1,0 +1,112 @@
+node_id,hr_uid,province,region_name,case_province,case_health_region
+0,1011,Newfoundland and Labrador,Eastern Regional Health Authority,Newfoundland and Labrador,Eastern
+1,1012,Newfoundland and Labrador,Central Regional Health Authority,Newfoundland and Labrador,Central
+2,1013,Newfoundland and Labrador,Western Regional Health Authority,Newfoundland and Labrador,Western
+3,1014,Newfoundland and Labrador,Labrador-Grenfell Regional Health Authority,Newfoundland and Labrador,Labrador-Grenfell
+4,1100,Prince Edward Island,Prince Edward Island,Prince Edward Island,PEI
+5,1201,Nova Scotia,Zone 1 - Western,Nova Scotia,Zone 1 - Western
+6,1202,Nova Scotia,Zone 2 - Northern,Nova Scotia,Zone 2 - Northern
+7,1203,Nova Scotia,Zone 3 - Eastern,Nova Scotia,Zone 3 - Eastern
+8,1204,Nova Scotia,Zone 4 - Central,Nova Scotia,Zone 4 - Central
+9,1301,New Brunswick,Zone 1 (Moncton area),New Brunswick,Zone 1 (Moncton area)
+10,1302,New Brunswick,Zone 2 (Saint John area),New Brunswick,Zone 2 (Saint John area)
+11,1303,New Brunswick,Zone 3 (Fredericton area),New Brunswick,Zone 3 (Fredericton area)
+12,1304,New Brunswick,Zone 4 (Edmundston area),New Brunswick,Zone 4 (Edmundston area)
+13,1305,New Brunswick,Zone 5 (Campbellton area),New Brunswick,Zone 5 (Campbellton area)
+14,1306,New Brunswick,Zone 6 (Bathurst area),New Brunswick,Zone 6 (Bathurst area)
+15,1307,New Brunswick,Zone 7 (Miramichi area),New Brunswick,Zone 7 (Miramichi area)
+16,2401,Quebec,Région du Bas-Saint-Laurent,Quebec,Bas-Saint-Laurent
+17,2402,Quebec,Région du Saguenay—Lac-Saint-Jean,Quebec,Saguenay
+18,2403,Quebec,Région de la Capitale-Nationale,Quebec,Capitale-Nationale
+19,2404,Quebec,Région de la Mauricie et du Centre-du-Québec,Quebec,Mauricie
+20,2405,Quebec,Région de l'Estrie,Quebec,Estrie
+21,2406,Quebec,Région de Montréal,Quebec,Montréal
+22,2407,Quebec,Région de l'Outaouais,Quebec,Outaouais
+23,2408,Quebec,Région de l'Abitibi-Témiscamingue,Quebec,Abitibi-Témiscamingue
+24,2409,Quebec,Région de la Côte-Nord,Quebec,Côte-Nord
+25,2410,Quebec,Région du Nord-du-Québec,Quebec,Nord-du-Québec
+26,2411,Quebec,Région de la Gaspésie—Îles-de-la-Madeleine,Quebec,Gaspésie-Îles-de-la-Madeleine
+27,2412,Quebec,Région de la Chaudière-Appalaches,Quebec,Chaudière-Appalaches
+28,2413,Quebec,Région de Laval,Quebec,Laval
+29,2414,Quebec,Région de Lanaudière,Quebec,Lanaudière
+30,2415,Quebec,Région des Laurentides,Quebec,Laurentides
+31,2416,Quebec,Région de la Montérégie,Quebec,Montérégie
+32,2417,Quebec,Région du Nunavik,Quebec,Nunavik
+33,2418,Quebec,Région des Terres-Cries-de-la-Baie-James,Quebec,Terres-Cries-de-la-Baie-James
+34,3526,Ontario,The District of Algoma Health Unit,Ontario,Algoma
+35,3527,Ontario,Brant County Health Unit,Ontario,Brant
+36,3530,Ontario,Durham Regional Health Unit,Ontario,Durham
+37,3533,Ontario,Grey Bruce Health Unit,Ontario,Grey Bruce
+38,3534,Ontario,Haldimand-Norfolk Health Unit,Ontario,Haldimand-Norfolk
+39,3535,Ontario,"Haliburton, Kawartha, Pine Ridge District Health Unit",Ontario,Haliburton Kawartha Pineridge
+40,3536,Ontario,Halton Regional Health Unit,Ontario,Halton
+41,3537,Ontario,City of Hamilton Health Unit,Ontario,Hamilton
+42,3538,Ontario,Hastings and Prince Edward Counties Health Unit,Ontario,Hastings Prince Edward
+43,3539,Ontario,Huron County Health Unit,Ontario,Huron Perth
+44,3540,Ontario,Chatham-Kent Health Unit,Ontario,Chatham-Kent
+45,3541,Ontario,"Kingston, Frontenac and Lennox and Addington Health Unit",Ontario,Kingston Frontenac Lennox & Addington
+46,3542,Ontario,Lambton Health Unit,Ontario,Lambton
+47,3543,Ontario,"Leeds, Grenville and Lanark District Health Unit",Ontario,Leeds Grenville and Lanark
+48,3544,Ontario,Middlesex-London Health Unit,Ontario,Middlesex-London
+49,3546,Ontario,Niagara Regional Area Health Unit,Ontario,Niagara
+50,3547,Ontario,North Bay Parry Sound District Health Unit,Ontario,North Bay Parry Sound
+51,3549,Ontario,Northwestern Health Unit,Ontario,Northwestern
+52,3551,Ontario,City of Ottawa Health Unit,Ontario,Ottawa
+53,3553,Ontario,Peel Regional Health Unit,Ontario,Peel
+54,3554,Ontario,Perth District Health Unit,Ontario,Perth
+55,3555,Ontario,Peterborough County–City Health Unit,Ontario,Peterborough
+56,3556,Ontario,Porcupine Health Unit,Ontario,Porcupine
+57,3557,Ontario,Renfrew County and District Health Unit,Ontario,Renfrew
+58,3558,Ontario,The Eastern Ontario Health Unit,Ontario,Eastern
+59,3560,Ontario,Simcoe Muskoka District Health Unit,Ontario,Simcoe Muskoka
+60,3561,Ontario,Sudbury and District Health Unit,Ontario,Sudbury
+61,3562,Ontario,Thunder Bay District Health Unit,Ontario,Thunder Bay
+62,3563,Ontario,Timiskaming Health Unit,Ontario,Timiskaming
+63,3565,Ontario,Waterloo Health Unit,Ontario,Waterloo
+64,3566,Ontario,Wellington-Dufferin-Guelph Health Unit,Ontario,Wellington Dufferin Guelph
+65,3568,Ontario,Windsor-Essex County Health Unit,Ontario,Windsor-Essex
+66,3570,Ontario,York Regional Health Unit,Ontario,York
+67,3575,Ontario,Oxford Elgin St. Thomas Health Unit,Ontario,Oxford
+68,3595,Ontario,City of Toronto Health Unit,Ontario,Toronto
+69,4601,Manitoba,Winnipeg Regional Health Authority,Manitoba,Winnipeg
+70,4602,Manitoba,Prairie Mountain Health,Manitoba,Prairie Mountain
+71,4603,Manitoba,Interlake-Eastern Regional Health Authority,Manitoba,Interlake-Eastern
+72,4604,Manitoba,Northern Regional Health Authority,Manitoba,Northern
+73,4605,Manitoba,Southern Health—Santé Sud,Manitoba,Southern Health
+74,4701,Saskatchewan,Sun Country Regional Health Authority,Saskatchewan,South
+75,4702,Saskatchewan,Five Hills Regional Health Authority,Saskatchewan,Central
+76,4703,Saskatchewan,Cypress Regional Health Authority,Saskatchewan,South
+77,4704,Saskatchewan,Regina Qu'Appelle Regional Health Authority,Saskatchewan,Regina
+78,4705,Saskatchewan,Sunrise Regional Health Authority,Saskatchewan,Central
+79,4706,Saskatchewan,Saskatoon Regional Health Authority,Saskatchewan,Saskatoon
+80,4707,Saskatchewan,Heartland Regional Health Authority,Saskatchewan,Central
+81,4708,Saskatchewan,Kelsey Trail Regional Health Authority,Saskatchewan,North
+82,4709,Saskatchewan,Prince Albert Parkland Regional Health Authority,Saskatchewan,North
+83,4710,Saskatchewan,Prairie North Regional Health Authority,Saskatchewan,North
+84,4711,Saskatchewan,Mamawetan Churchill River Regional Health Authority,Saskatchewan,Far North
+85,4712,Saskatchewan,Keewatin Yatthé Regional Health Authority,Saskatchewan,Far North
+86,4713,Saskatchewan,Athabasca Health Authority,Saskatchewan,Far North
+87,4831,Alberta,South Zone,Alberta,South
+88,4832,Alberta,Calgary Zone,Alberta,Calgary
+89,4833,Alberta,Central Zone,Alberta,Central
+90,4834,Alberta,Edmonton Zone,Alberta,Edmonton
+91,4835,Alberta,North Zone,Alberta,North
+92,5911,British Columbia,East Kootenay Health Service Delivery Area,British Columbia,Interior
+93,5912,British Columbia,Kootenay-Boundary Health Service Delivery Area,British Columbia,Interior
+94,5913,British Columbia,Okanagan Health Service Delivery Area,British Columbia,Interior
+95,5914,British Columbia,Thompson/Cariboo Health Service Delivery Area,British Columbia,Interior
+96,5921,British Columbia,Fraser East Health Service Delivery Area,British Columbia,Fraser
+97,5922,British Columbia,Fraser North Health Service Delivery Area,British Columbia,Fraser
+98,5923,British Columbia,Fraser South Health Service Delivery Area,British Columbia,Fraser
+99,5931,British Columbia,Richmond Health Service Delivery Area,British Columbia,Vancouver Coastal
+100,5932,British Columbia,Vancouver Health Service Delivery Area,British Columbia,Vancouver Coastal
+101,5933,British Columbia,North Shore/Coast Garibaldi Health Service Delivery Area,British Columbia,Vancouver Coastal
+102,5941,British Columbia,South Vancouver Island Health Service Delivery Area,British Columbia,Island
+103,5942,British Columbia,Central Vancouver Island Health Service Delivery Area,British Columbia,Island
+104,5943,British Columbia,North Vancouver Island Health Service Delivery Area,British Columbia,Island
+105,5951,British Columbia,Northwest Health Service Delivery Area,British Columbia,Northern
+106,5952,British Columbia,Northern Interior Health Service Delivery Area,British Columbia,Interior
+107,5953,British Columbia,Northeast Health Service Delivery Area,British Columbia,Northern
+108,6001,Yukon,Yukon,Yukon,Yukon
+109,6101,Northwest Territories,Northwest Territories,Northwest Territories,NWT
+110,6201,Nunavut,Nunavut,Nunavut,Nunavut

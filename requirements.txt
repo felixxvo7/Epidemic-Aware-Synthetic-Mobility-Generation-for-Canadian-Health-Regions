@@ -10,6 +10,8 @@ pyarrow>=14.0
 
 # Graph and network
 networkx>=3.2
+# Optional: temporal network evolution (igraph-based; ~15 MB + deps)
+# temporal-network-analysis @ git+https://github.com/cadrianas/NetworkPackage
 
 # Routing
 openrouteservice>=2.3
